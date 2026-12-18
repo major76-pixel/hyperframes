@@ -1,0 +1,823 @@
+[
+ {
+  "i": 0,
+  "spk": "n",
+  "text": "Alle sagten: Mit fünfhundert Euro startest du kein Business. Ray hat es trotzdem versucht.",
+  "start": 0.3,
+  "end": 5.368,
+  "words": [
+   [
+    "Alle",
+    0.3,
+    0.567
+   ],
+   [
+    "sagten:",
+    0.6,
+    1.2
+   ],
+   [
+    "Mit",
+    1.367,
+    1.567
+   ],
+   [
+    "fünfhundert",
+    1.633,
+    1.967
+   ],
+   [
+    "Euro",
+    2.1,
+    2.367
+   ],
+   [
+    "startest",
+    2.433,
+    2.7
+   ],
+   [
+    "du",
+    2.767,
+    2.833
+   ],
+   [
+    "kein",
+    2.9,
+    3.033
+   ],
+   [
+    "Business.",
+    3.1,
+    3.733
+   ],
+   [
+    "Ray",
+    3.967,
+    4.167
+   ],
+   [
+    "hat",
+    4.233,
+    4.3
+   ],
+   [
+    "es",
+    4.367,
+    4.433
+   ],
+   [
+    "trotzdem",
+    4.467,
+    4.767
+   ],
+   [
+    "versucht.",
+    4.833,
+    5.433
+   ]
+  ]
+ },
+ {
+  "i": 1,
+  "spk": "n",
+  "text": "Das ist Ray. Neunzehn. Wohnt mit seiner Mama in zwei kleinen Zimmern.",
+  "start": 5.518,
+  "end": 9.922,
+  "words": [
+   [
+    "Das",
+    5.518,
+    5.718
+   ],
+   [
+    "ist",
+    5.785,
+    5.852
+   ],
+   [
+    "Ray.",
+    5.918,
+    6.252
+   ],
+   [
+    "Neunzehn.",
+    6.785,
+    7.318
+   ],
+   [
+    "Wohnt",
+    7.718,
+    7.918
+   ],
+   [
+    "mit",
+    7.985,
+    8.052
+   ],
+   [
+    "seiner",
+    8.085,
+    8.252
+   ],
+   [
+    "Mama",
+    8.318,
+    8.585
+   ],
+   [
+    "in",
+    8.685,
+    8.785
+   ],
+   [
+    "zwei",
+    8.818,
+    8.985
+   ],
+   [
+    "kleinen",
+    9.118,
+    9.385
+   ],
+   [
+    "Zimmern.",
+    9.452,
+    9.918
+   ]
+  ]
+ },
+ {
+  "i": 2,
+  "spk": "m",
+  "text": "Ich weiß nicht, wie wir diesen Monat die Miete bezahlen sollen.",
+  "start": 10.222,
+  "end": 13.16,
+  "words": [
+   [
+    "Ich",
+    10.222,
+    10.355
+   ],
+   [
+    "weiß",
+    10.422,
+    10.689
+   ],
+   [
+    "nicht,",
+    10.755,
+    10.989
+   ],
+   [
+    "wie",
+    11.022,
+    11.089
+   ],
+   [
+    "wir",
+    11.133,
+    11.222
+   ],
+   [
+    "diesen",
+    11.289,
+    11.422
+   ],
+   [
+    "Monat",
+    11.489,
+    11.755
+   ],
+   [
+    "die",
+    11.789,
+    11.822
+   ],
+   [
+    "Miete",
+    11.889,
+    12.155
+   ],
+   [
+    "bezahlen",
+    12.255,
+    12.555
+   ],
+   [
+    "sollen.",
+    12.622,
+    13.222
+   ]
+  ]
+ },
+ {
+  "i": 3,
+  "spk": "r",
+  "text": "Mach dir keine Sorgen, Mama. Ich finde eine Lösung.",
+  "start": 13.31,
+  "end": 15.776,
+  "words": [
+   [
+    "Mach",
+    13.31,
+    13.444
+   ],
+   [
+    "dir",
+    13.51,
+    13.577
+   ],
+   [
+    "keine",
+    13.644,
+    13.844
+   ],
+   [
+    "Sorgen,",
+    13.91,
+    14.177
+   ],
+   [
+    "Mama.",
+    14.21,
+    14.71
+   ],
+   [
+    "Ich",
+    14.777,
+    14.844
+   ],
+   [
+    "finde",
+    14.91,
+    15.11
+   ],
+   [
+    "eine",
+    15.154,
+    15.244
+   ],
+   [
+    "Lösung.",
+    15.31,
+    15.844
+   ]
+  ]
+ },
+ {
+  "i": 4,
+  "spk": "r",
+  "text": "Ich muss daraus mehr machen.",
+  "start": 16.076,
+  "end": 17.558,
+  "words": [
+   [
+    "Ich",
+    16.076,
+    16.21
+   ],
+   [
+    "muss",
+    16.276,
+    16.41
+   ],
+   [
+    "daraus",
+    16.476,
+    16.743
+   ],
+   [
+    "mehr",
+    16.81,
+    17.01
+   ],
+   [
+    "machen.",
+    17.076,
+    17.61
+   ]
+  ]
+ },
+ {
+  "i": 5,
+  "spk": "n",
+  "text": "Nachts sucht er Gebrauchtwagen. Dann: ein alter Opel Corsa. Zerkratzt, dreckig. Fünfhundert Euro.",
+  "start": 17.858,
+  "end": 24.263,
+  "words": [
+   [
+    "Nachts",
+    17.858,
+    18.258
+   ],
+   [
+    "sucht",
+    18.324,
+    18.524
+   ],
+   [
+    "er",
+    18.558,
+    18.591
+   ],
+   [
+    "Gebrauchtwagen.",
+    18.624,
+    19.491
+   ],
+   [
+    "Dann:",
+    19.658,
+    20.124
+   ],
+   [
+    "ein",
+    20.324,
+    20.458
+   ],
+   [
+    "alter",
+    20.524,
+    20.724
+   ],
+   [
+    "Opel",
+    20.791,
+    20.924
+   ],
+   [
+    "Corsa.",
+    20.991,
+    21.558
+   ],
+   [
+    "Zerkratzt,",
+    21.724,
+    22.424
+   ],
+   [
+    "dreckig.",
+    22.524,
+    23.324
+   ],
+   [
+    "Fünfhundert",
+    23.358,
+    23.724
+   ],
+   [
+    "Euro.",
+    23.791,
+    24.324
+   ]
+  ]
+ },
+ {
+  "i": 6,
+  "spk": "n",
+  "text": "Andere hätten ihn nicht mal angeschaut. Ray sah eine Chance.",
+  "start": 24.413,
+  "end": 27.814,
+  "words": [
+   [
+    "Andere",
+    24.413,
+    24.746
+   ],
+   [
+    "hätten",
+    24.78,
+    24.946
+   ],
+   [
+    "ihn",
+    25.013,
+    25.08
+   ],
+   [
+    "nicht",
+    25.124,
+    25.213
+   ],
+   [
+    "mal",
+    25.28,
+    25.413
+   ],
+   [
+    "angeschaut.",
+    25.48,
+    26.246
+   ],
+   [
+    "Ray",
+    26.48,
+    26.746
+   ],
+   [
+    "sah",
+    26.813,
+    26.946
+   ],
+   [
+    "eine",
+    26.98,
+    27.146
+   ],
+   [
+    "Chance.",
+    27.213,
+    27.88
+   ]
+  ]
+ },
+ {
+  "i": 7,
+  "spk": "n",
+  "text": "Zwei Tage lang: waschen, schrubben, polieren, saugen.",
+  "start": 28.014,
+  "end": 31.883,
+  "words": [
+   [
+    "Zwei",
+    28.014,
+    28.28
+   ],
+   [
+    "Tage",
+    28.347,
+    28.614
+   ],
+   [
+    "lang:",
+    28.747,
+    29.08
+   ],
+   [
+    "waschen,",
+    29.28,
+    29.88
+   ],
+   [
+    "schrubben,",
+    29.914,
+    30.48
+   ],
+   [
+    "polieren,",
+    30.58,
+    31.28
+   ],
+   [
+    "saugen.",
+    31.347,
+    31.947
+   ]
+  ]
+ },
+ {
+  "i": 8,
+  "spk": "n",
+  "text": "Dann das Inserat: elfhundertneunundneunzig Euro.",
+  "start": 32.033,
+  "end": 35.168,
+  "words": [
+   [
+    "Dann",
+    32.033,
+    32.233
+   ],
+   [
+    "das",
+    32.3,
+    32.366
+   ],
+   [
+    "Inserat:",
+    32.433,
+    33.366
+   ],
+   [
+    "elfhundertneunundneunzig",
+    33.433,
+    34.5
+   ],
+   [
+    "Euro.",
+    34.633,
+    35.233
+   ]
+  ]
+ },
+ {
+  "i": 9,
+  "spk": "n",
+  "text": "Am nächsten Morgen: eine Nachricht.",
+  "start": 35.468,
+  "end": 37.604,
+  "words": [
+   [
+    "Am",
+    35.468,
+    35.601
+   ],
+   [
+    "nächsten",
+    35.634,
+    35.934
+   ],
+   [
+    "Morgen:",
+    36.001,
+    36.534
+   ],
+   [
+    "eine",
+    36.734,
+    36.934
+   ],
+   [
+    "Nachricht.",
+    37.034,
+    37.668
+   ]
+  ]
+ },
+ {
+  "i": 10,
+  "spk": "b",
+  "text": "Ich geb dir tausend Euro. Bar. Ich nehm ihn direkt mit.",
+  "start": 37.754,
+  "end": 41.22,
+  "words": [
+   [
+    "Ich",
+    37.754,
+    37.887
+   ],
+   [
+    "geb",
+    37.954,
+    38.021
+   ],
+   [
+    "dir",
+    38.087,
+    38.221
+   ],
+   [
+    "tausend",
+    38.287,
+    38.687
+   ],
+   [
+    "Euro.",
+    38.754,
+    39.087
+   ],
+   [
+    "Bar.",
+    39.487,
+    39.921
+   ],
+   [
+    "Ich",
+    40.087,
+    40.221
+   ],
+   [
+    "nehm",
+    40.254,
+    40.354
+   ],
+   [
+    "ihn",
+    40.421,
+    40.487
+   ],
+   [
+    "direkt",
+    40.587,
+    40.821
+   ],
+   [
+    "mit.",
+    40.921,
+    41.287
+   ]
+  ]
+ },
+ {
+  "i": 11,
+  "spk": "n",
+  "text": "Aus fünfhundert wurden tausend. In drei Tagen.",
+  "start": 41.47,
+  "end": 44.606,
+  "words": [
+   [
+    "Aus",
+    41.47,
+    41.67
+   ],
+   [
+    "fünfhundert",
+    41.737,
+    42.27
+   ],
+   [
+    "wurden",
+    42.47,
+    42.737
+   ],
+   [
+    "tausend.",
+    42.803,
+    43.37
+   ],
+   [
+    "In",
+    43.537,
+    43.67
+   ],
+   [
+    "drei",
+    43.737,
+    44.003
+   ],
+   [
+    "Tagen.",
+    44.07,
+    44.67
+   ]
+  ]
+ },
+ {
+  "i": 12,
+  "spk": "n",
+  "text": "Jetzt zwei Angebote. VW Polo: beliebt, aber zweihundertzehntausend Kilometer. Oder Opel Corsa: besserer Zustand, aber schwerer zu verkaufen.",
+  "start": 44.906,
+  "end": 54.308,
+  "words": [
+   [
+    "Jetzt",
+    44.906,
+    45.239
+   ],
+   [
+    "zwei",
+    45.306,
+    45.506
+   ],
+   [
+    "Angebote.",
+    45.573,
+    46.273
+   ],
+   [
+    "VW",
+    46.506,
+    46.839
+   ],
+   [
+    "Polo:",
+    46.873,
+    47.506
+   ],
+   [
+    "beliebt,",
+    47.573,
+    48.173
+   ],
+   [
+    "aber",
+    48.306,
+    48.439
+   ],
+   [
+    "zweihundertzehntausend",
+    48.573,
+    49.439
+   ],
+   [
+    "Kilometer.",
+    49.506,
+    50.439
+   ],
+   [
+    "Oder",
+    50.506,
+    50.706
+   ],
+   [
+    "Opel",
+    50.906,
+    51.106
+   ],
+   [
+    "Corsa:",
+    51.173,
+    51.839
+   ],
+   [
+    "besserer",
+    51.906,
+    52.239
+   ],
+   [
+    "Zustand,",
+    52.273,
+    52.839
+   ],
+   [
+    "aber",
+    52.906,
+    53.106
+   ],
+   [
+    "schwerer",
+    53.173,
+    53.506
+   ],
+   [
+    "zu",
+    53.573,
+    53.639
+   ],
+   [
+    "verkaufen.",
+    53.706,
+    54.373
+   ]
+  ]
+ },
+ {
+  "i": 13,
+  "spk": "n",
+  "text": "Welches soll Ray nehmen? Schreib's in die Kommentare. Folge zwei entscheidet ihr.",
+  "start": 54.658,
+  "end": 58.926,
+  "words": [
+   [
+    "Welches",
+    54.658,
+    54.991
+   ],
+   [
+    "soll",
+    55.024,
+    55.124
+   ],
+   [
+    "Ray",
+    55.191,
+    55.391
+   ],
+   [
+    "nehmen?",
+    55.524,
+    55.724
+   ],
+   [
+    "Schreib's",
+    55.991,
+    56.258
+   ],
+   [
+    "in",
+    56.291,
+    56.324
+   ],
+   [
+    "die",
+    56.358,
+    56.391
+   ],
+   [
+    "Kommentare.",
+    56.458,
+    56.991
+   ],
+   [
+    "Folge",
+    57.324,
+    57.591
+   ],
+   [
+    "zwei",
+    57.658,
+    57.924
+   ],
+   [
+    "entscheidet",
+    58.058,
+    58.458
+   ],
+   [
+    "ihr.",
+    58.524,
+    58.991
+   ]
+  ]
+ }
+]
