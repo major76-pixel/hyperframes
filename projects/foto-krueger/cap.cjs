@@ -1,0 +1,9 @@
+// node cap.cjs still t1,t2,... out | node cap.cjs seq from to outdir
+const {chromium}=require('playwright');const http=require('http'),fs=require('fs'),p=require('path');const root=p.join(__dirname,'app');
+const MT={'.html':'text/html','.js':'text/javascript','.json':'application/json','.jpg':'image/jpeg','.png':'image/png','.woff2':'font/woff2'};
+const srv=http.createServer((q,r)=>fs.readFile(p.join(root,q.url.split('?')[0]),(e,d)=>{if(e){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':MT[p.extname(q.url.split('?')[0])]||'application/octet-stream'});r.end(d)})).listen(0,async()=>{
+const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const g=await b.newPage({viewport:{width:1080,height:1920}});g.on('console',m=>{const s=m.text();if(!/GPU stall|GL Driver/.test(s))console.log(s.slice(0,900))});g.on('pageerror',e=>console.log('ERR',e.message));
+await g.goto(`http://localhost:${srv.address().port}/main.html${process.env.SC?'?s='+process.env.SC:''}`);await g.evaluate(()=>init());const [,,mode,a,c,d]=process.argv;const save=(f,s)=>fs.writeFileSync(f,Buffer.from(s.split(',')[1],'base64'));
+if(mode=='still'){fs.mkdirSync(c,{recursive:true});if(d)for(const k of['photo','photoB'])save(`${c}/_${k}.jpg`,await g.evaluate(k=>pic(k),k));for(const t of a.split(',')){const s=Date.now();save(`${c}/${(+t).toFixed(2).padStart(5,'0')}.jpg`,await g.evaluate(t=>frame(t),+t));console.log(t,Date.now()-s)}}
+else{const {FROM,TO}=process.env;let N=0;for(let i=+a;i<+c;i+=+(process.env.STEP||1)){const f=`${d}/${String(i).padStart(5,'0')}.jpg`;if(fs.existsSync(f))continue;try{fs.writeFileSync(f+'.lock','',{flag:'wx'})}catch{continue}save(f+'.tmp',await g.evaluate(t=>frame(t),i/30));fs.renameSync(f+'.tmp',f);fs.unlinkSync(f+'.lock')}}
+await b.close();srv.close()})

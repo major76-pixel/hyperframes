@@ -1,0 +1,1 @@
+cd /tmp/claude-0/s/740019913496/scratchpad; js/node_modules/.bin/esbuild src/main.js --bundle --outfile=app/main.js --log-level=error --alias:three=/tmp/claude-0/s/740019913496/scratchpad/js/node_modules/three
