@@ -1,0 +1,5 @@
+const {chromium}=require('playwright');const http=require('http'),fs=require('fs'),p=require('path');const root=p.join(__dirname,'app');const [,,k,W,H,N,out]=process.argv;
+const MT={'.html':'text/html','.js':'text/javascript','.json':'application/json','.jpg':'image/jpeg','.woff2':'font/woff2'};
+const srv=http.createServer((q,r)=>fs.readFile(p.join(root,q.url),(e,d)=>{if(e){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':MT[p.extname(q.url)]||'application/octet-stream'});r.end(d)})).listen(0,async()=>{
+const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const g=await b.newPage();g.on('console',m=>{const s=m.text();if(!/GPU stall|GL Driver/.test(s))console.log(s.slice(0,900))});g.on('pageerror',e=>console.log('ERR',e.message));
+await g.goto(`http://localhost:${srv.address().port}/brand.html`);const s=await g.evaluate(a=>make(...a),[k,+W,+H,+N]);fs.writeFileSync(out,Buffer.from(s.split(',')[1],'base64'));console.log(k,await g.evaluate(()=>window.tw));await b.close();srv.close()})
