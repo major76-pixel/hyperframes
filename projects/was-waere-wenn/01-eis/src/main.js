@@ -4,6 +4,7 @@ import * as W from './world.js'
 import {person,run,hand} from './figure.js'
 import TL from '../timeline.json'
 import SCRIPT from '../script.json'
+import WORDS from '../words.json'
 import g6 from '@fontsource/gelasio/files/gelasio-latin-600-normal.woff2'
 import g4 from '@fontsource/gelasio/files/gelasio-latin-500-normal.woff2'
 import i7 from '@fontsource/inter/files/inter-latin-700-normal.woff2'
@@ -107,7 +108,7 @@ const SUB=[[0,'WASSER 2 °C'],[9.6,'UNTER DEM EIS'],[17.4,'MINUTE 1: ATMEN'],[22
 function overlay(t){X.setTransform(SC,0,0,SC,0,0)
   if(t<3.5){const a=1-ss(3.05,3.5,t);rich('Was wäre, wenn du | im *Eis* *einbrichst?*',86,540,500,{a,max:1000,lh:1.2})}
   const ha=ss(3.5,3.9,t)*(1-ss(54.5,54.7,t));if(ha>0){const v=Math.round(track(HV,t)[0]);const low=v>=85;{const g=X.createRadialGradient(0,0,0,0,0,1);for(let i=0;i<=10;i++)g.addColorStop(i/10,`rgba(0,10,16,${.36*ha*(1-ss(15.9,16.3,t)*(1-ss(17.5,17.8,t)))*(1-ss(27.45,27.6,t)*(1-ss(28.15,28.4,t)))*Math.pow(Math.cos(i/10*Math.PI/2),2)})`);X.save();X.translate(190,808);X.scale(520,260);X.fillStyle=g;X.fillRect(-1,-1,2,2);X.restore()}label('PANIK',72,748,25,3,ha);X.font='600 82px Gelasio';X.textAlign='left';X.globalAlpha=ha;X.shadowColor='rgba(0,8,14,.9)';X.shadowBlur=22*SC;X.fillStyle=low?RED:'#fff';X.fillText(v+' %',70,828);X.shadowColor='transparent';X.globalAlpha=1;let s='';SUB.forEach(q=>{if(t>=q[0])s=q[1]});label(s,72,870,22,2.4,ha*.92)}
-  for(const[k]of SCRIPT){if(!CAP[k])continue;const t0=TL.vo[k],d=DUR[k]||2.5;for(const[s,a,b]of CAP[k]){const A=t0+a*d,nx=Math.min(...Object.values(TL.vo).filter(q=>q>t0)),B=Math.min(t0+b*d+(b>=1?.25:0),nx-.02);if(t>A&&t<B){rich(s,58,540,1300,{a:ss(A,A+.1,t)*(1-ss(B-.1,B,t)),max:820})}}}
+  for(const[k]of SCRIPT){if(!CAP[k])continue;const t0=TL.vo[k],w=WORDS[k],nx=Math.min(...Object.values(TL.vo).filter(q=>q>t0));let n=0;CAP[k].forEach(([s],i)=>{const A=t0+w[n][0]-.04;n+=s.split(' ').length;const B=Math.min(i+1<CAP[k].length?t0+w[n][0]-.05:t0+w.at(-1)[1]+.35,nx-.05);if(t>A&&t<B)rich(s,58,540,1300,{a:ss(A,A+.1,t)*(1-ss(B-.1,B,t)),max:820})})}
   const c=ss(TL.card,TL.card+.5,t);if(c>0){label('SIMULATION',540,690,23,5,c,'#fff','center');rich('Im *Eis* eingebrochen',92,540,800,{a:c,max:1000});rich('Stehendes Gewässer: Eis trägt erst ab 15\u00a0cm Dicke. Im Notfall 112\u00a0rufen und an Land bleiben.',42,540,905,{a:c*ss(TL.card+.3,TL.card+.8,t),w:500,max:800,lh:1.35});rich('Was *rufst* du der Person zu?',58,540,1165,{a:ss(TL.card+.9,TL.card+1.4,t),max:900})}
 }
 // ---- frame
