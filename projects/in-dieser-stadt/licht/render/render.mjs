@@ -1,0 +1,10 @@
+import {createRequire} from 'module';import http from 'http';import fs from 'fs';import {spawn} from 'child_process';
+const require=createRequire('/opt/node22/lib/node_modules/');const {chromium}=require('playwright');
+const [,,mode,a,b,outp,rw='1080',fps='30']=process.argv;
+const css=['lexend/files/lexend-latin-700-normal.woff2','fredoka/files/fredoka-latin-600-normal.woff2'].map((f,i)=>`@font-face{font-family:${i?'Fredoka':'Lexend'};font-weight:${i?600:700};src:url(data:font/woff2;base64,${fs.readFileSync('node_modules/@fontsource/'+f).toString('base64')})}`).join('');
+const html=`<style>${css}body{margin:0;font-family:Fredoka}</style><i style="font:700 9px Lexend">a</i><i style="font:600 9px Fredoka">ä</i><canvas id=c></canvas><script>window.RW=${rw};window.WORDS=${fs.readFileSync('../audio/wt.json')}</script>`;
+const br=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const pg=await br.newPage();pg.on('console',m=>console.error(m.text().slice(0,600)));pg.on('pageerror',e=>console.error('ERR',e.stack.slice(0,600)));
+await pg.setContent('<meta charset=utf8>'+html);await pg.evaluate(()=>Promise.all([document.fonts.load('700 40px Lexend'),document.fonts.load('600 40px Fredoka','ÄBC')]));await pg.addScriptTag({path:'bundle.js'});await pg.waitForFunction('window.READY',{timeout:90000});
+if(mode=='still'){for(const t of a.split(',')){const s=Date.now();const d=await pg.evaluate(t=>window.grab(t),+t);fs.writeFileSync(`${b}/s${String((+t).toFixed(2)).padStart(5,'0')}.jpg`,Buffer.from(d,'base64'));console.log(t,Date.now()-s)}}
+else{const f=+fps,ff=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-framerate',f,'-c:v','mjpeg','-i','-','-c:v','libx264','-threads','1','-preset','veryfast','-crf','14','-pix_fmt','yuv420p',outp],{stdio:['pipe','inherit','inherit']});for(let i=+a;i<+b;i++){const d=await pg.evaluate(t=>window.grab(t),i/f);if(!ff.stdin.write(Buffer.from(d,'base64')))await new Promise(r=>ff.stdin.once('drain',r));if(i%60==0)console.log(i)}ff.stdin.end();await new Promise(r=>ff.on('close',r));console.log('done')}
+await br.close();

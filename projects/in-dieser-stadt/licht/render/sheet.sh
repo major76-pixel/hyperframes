@@ -1,0 +1,1 @@
+D="d_$4"; mkdir -p "$D"; rm -f "$D"/*.jpg; node render.mjs still $1 "$D" 2>&1 | grep -iE "err"; ffmpeg -v error -y -pattern_type glob -i "$D/s*.jpg" -vf "scale=${3:-360}:-1,tile=${2:-5x2}" -frames:v 1 $4.jpg

@@ -1,0 +1,5 @@
+import json,urllib.request,sys
+p="""Instrumental only, no vocals. Background score for a mysterious animated bedtime-story TikTok, cinematic, dark-whimsical. Starts immediately with a curious plucked pizzicato and music-box motif over soft low synth pulse, about 100 BPM, light and slightly comedic for the first 20 seconds. Then warm melancholic piano. At 40 seconds it turns tense: ticking percussion, low strings ostinato, growing suspense while following someone at night. At 50 seconds eerie wide reveal with deep braam and choir pad. Final 10 seconds: near silence, a single high sustained string and heartbeat, building to an abrupt stop."""
+r=urllib.request.Request("https://api.elevenlabs.io/v1/music?output_format=mp3_44100_128",json.dumps(dict(prompt=p,music_length_ms=74000,force_instrumental=True)).encode(),{"xi-api-key":"sk_dummy","Content-Type":"application/json"})
+try: open("music.mp3","wb").write(urllib.request.urlopen(r,timeout=110).read()); print("ok")
+except urllib.error.HTTPError as e: print(e.code,e.read()[:500])
